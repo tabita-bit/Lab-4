@@ -32,6 +32,7 @@ This project implements a todo list manager in React, covering all four CRUD ope
 ## Project Structure
 ```
 todo-crud-app/
+├── public/                      # Static public assets
 ├── src/
 │   ├── components/
 │   │   ├── TodoInput.jsx     # Input field + Add button
@@ -58,8 +59,8 @@ todo-crud-app/
 
 ### Installation
 ```bash
-git clone https://github.com/tabita-bit/Lab-4.git
-cd Lab-4
+git clone https://github.com/tabita-bit/todo-crud-app.git
+cd todo-crud-app
 npm install
 ```
 
