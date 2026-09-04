@@ -46,8 +46,8 @@ todo-crud-app/
 ├── .gitignore                   # Files/folders excluded from git
 ├── eslint.config.js             # ESLint rules
 ├── index.html                   # HTML entry point
-├── package.json                 # Project metadata & dependencies
 ├── package-lock.json            # Locked dependency versions
+├── package.json                 # Project metadata & dependencies
 └── vite.config.js               # Vite build configuration
 ```
 
