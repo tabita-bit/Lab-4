@@ -1,16 +1,81 @@
-# React + Vite
+# Todo CRUD App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application implementing full CRUD (Create, Read, Update, Delete) operations for a todo list, with local component state and no backend dependency.
 
-Currently, two official plugins are available:
+## Table of Contents
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Available Scripts](#available-scripts)
+- [Author](#author)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
+This project implements a todo list manager in React, covering all four CRUD operations: adding a todo, listing todos, editing a todo in place, and deleting a todo. State is managed in the root `App` component and passed down to child components via props. It was built as part of coursework to practice component composition, state lifting, and controlled inputs.
 
-## React Compiler
+## Features
+- Add new todos via a text input
+- List all todos, with an empty-state message when none exist
+- Edit a todo in place (toggle between view and edit mode per item)
+- Delete a todo
+- Dark-themed UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+| Category   | Technology       |
+|------------|-------------------|
+| Framework  | React 19          |
+| Build Tool | Vite              |
+| Linting    | ESLint            |
+| Language   | JavaScript (JSX)  |
 
-## Expanding the ESLint configuration
+## Project Structure
+```
+todo-crud-app/
+├── src/
+│   ├── components/
+│   │   ├── TodoInput.jsx     # Input field + Add button
+│   │   ├── TodoList.jsx      # Renders the list, or an empty-state message
+│   │   └── TodoItem.jsx      # Single todo — view/edit/delete
+│   ├── assets/                # Static assets
+│   ├── App.jsx                 # Root component — holds todos state, CRUD handlers
+│   ├── App.css                 # App styling
+│   ├── main.jsx                 # Entry point
+│   └── index.css                # Base/global styles
+├── .gitignore                   # Files/folders excluded from git
+├── eslint.config.js             # ESLint rules
+├── index.html                   # HTML entry point
+├── package.json                 # Project metadata & dependencies
+├── package-lock.json            # Locked dependency versions
+└── vite.config.js               # Vite build configuration
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher recommended)
+- npm
+
+### Installation
+```bash
+git clone https://github.com/tabita-bit/Lab-4.git
+cd Lab-4
+npm install
+```
+
+### Run the development server
+```bash
+npm run dev
+```
+Then open the local URL shown in the terminal (usually `http://localhost:5174`).
+
+## Available Scripts
+| Command           | Description                        |
+|--------------------|-------------------------------------|
+| `npm run dev`      | Start the development server        |
+| `npm run build`    | Build the app for production        |
+| `npm run preview`  | Preview the production build        |
+| `npm run lint`     | Run ESLint checks                   |
+
+## Author
+Tabita Mali — [github.com/tabita-bit](https://github.com/tabita-bit)
